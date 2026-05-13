@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduTech Academy — Sign In</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-page">
+
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <div class="auth-wrapper">
+    <div class="auth-card">
+
+      <div class="auth-logo">
+        <img src="images/logo.png" alt="EduTech Academy">
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-target="signinPanel">Sign In</button>
+        <button class="auth-tab"        data-target="signupPanel">Sign Up</button>
+      </div>
+
+      <!-- SIGN IN -->
+      <div class="auth-panel active" id="signinPanel">
+        <h1 class="auth-heading">Welcome back</h1>
+        <p class="auth-sub">Continue your learning journey</p>
+
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <div class="form-input-wrap">
+            <i class="fas fa-user icon"></i>
+            <input type="text" class="form-input" id="signinName" placeholder="Enter Your Name" autocomplete="off">
+          </div>
+          <div class="error-msg" id="signinNameErr"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <div class="form-input-wrap">
+            <i class="fas fa-lock icon"></i>
+            <input type="password" class="form-input" id="signinPass" placeholder="Min. 8 characters">
+          </div>
+          <div class="error-msg" id="signinPassErr"></div>
+        </div>
+
+        <button class="btn-auth" id="signinBtn">
+          <i class="fas fa-sign-in-alt"></i> Sign In
+        </button>
+      </div>
+
+      <!-- SIGN UP -->
+      <div class="auth-panel" id="signupPanel">
+        <h1 class="auth-heading">Create account</h1>
+        <p class="auth-sub">Start learning for free today</p>
+
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <div class="form-input-wrap">
+            <i class="fas fa-user icon"></i>
+            <input type="text" class="form-input" id="signupName" placeholder="Enter Your Name" autocomplete="off">
+          </div>
+          <div class="error-msg" id="signupNameErr"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <div class="form-input-wrap">
+            <i class="fas fa-envelope icon"></i>
+            <input type="email" class="form-input" id="signupEmail" placeholder="you@email.com">
+          </div>
+          <div class="error-msg" id="signupEmailErr"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <div class="form-input-wrap">
+            <i class="fas fa-lock icon"></i>
+            <input type="password" class="form-input" id="signupPass" placeholder="Min. 8 characters">
+          </div>
+          <div class="error-msg" id="signupPassErr"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Confirm Password</label>
+          <div class="form-input-wrap">
+            <i class="fas fa-lock icon"></i>
+            <input type="password" class="form-input" id="signupConf" placeholder="Repeat your password">
+          </div>
+          <div class="error-msg" id="signupConfErr"></div>
+        </div>
+
+        <button class="btn-auth" id="signupBtn">
+          <i class="fas fa-user-plus"></i> Create Account
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="toast-container"></div>
+  <script src="js/shared.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

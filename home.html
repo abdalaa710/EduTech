@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduTech Academy — Courses</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="home-page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="home.html" class="header-logo">
+      <img src="images/logo.png" alt="EduTech Academy">
+    </a>
+    <div class="header-right">
+      <div class="header-search">
+        <i class="fas fa-search"></i>
+        <input type="text" id="headerSearch" placeholder="Search courses...">
+      </div>
+      <a href="profile.html" class="avatar-btn" id="userAvatar" title="Profile">A</a>
+    </div>
+  </header>
+
+  <div class="page-wrapper">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <div class="hero-logo-badge">
+            <img src="images/logo.png" alt="EduTech" class="hero-logo-img">
+          </div>
+          <div class="hero-eyebrow"><i class="fas fa-fire"></i> #1 Online Learning Platform</div>
+          <h1 class="hero-title">
+            Learn the Skills of<br>
+            <span class="hl">Tomorrow, Today</span>
+          </h1>
+          <p class="hero-desc">
+            Master in-demand tech skills with expert-led courses, real projects, and AI-powered support — all in one place.
+          </p>
+          <div class="hero-btns">
+            <a href="#courses" class="btn btn-primary"><i class="fas fa-rocket"></i> Explore Courses</a>
+            <a href="profile.html" class="btn btn-ghost"><i class="fas fa-chart-bar"></i> My Progress</a>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-num">10</div>
+            <div class="stat-label">Courses</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">100</div>
+            <div class="stat-label">Lessons</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">75K+</div>
+            <div class="stat-label">Students</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">4.8★</div>
+            <div class="stat-label">Rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section class="courses-section" id="courses">
+      <div class="section-header">
+        <h2 class="section-title">All <span>Courses</span></h2>
+        <a href="profile.html" class="btn btn-ghost" style="font-size:0.85rem">
+          <i class="fas fa-user-circle"></i> My Learning
+        </a>
+      </div>
+      <div class="courses-grid" id="coursesGrid"></div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="about-section" id="about">
+      <div class="about-inner">
+        <div class="about-left">
+          <div class="about-tag"><i class="fas fa-info-circle"></i> About Us</div>
+          <h2 class="about-title">Building the <span>Future</span><br>of Education</h2>
+          <p class="about-desc">
+            EduTech Academy is a modern online learning platform dedicated to making world-class tech education accessible to everyone.
+            We partner with top instructors and industry experts to bring you the most up-to-date, practical courses.
+          </p>
+          <ul class="about-list">
+            <li><i class="fas fa-check-circle"></i> Real-world projects and hands-on learning</li>
+            <li><i class="fas fa-check-circle"></i> AI-powered assistant available 24/7</li>
+            <li><i class="fas fa-check-circle"></i> Track your progress across all courses</li>
+            <li><i class="fas fa-check-circle"></i> Learn at your own pace, anytime</li>
+          </ul>
+        </div>
+
+        <div class="about-right">
+          <div class="about-card">
+            <div class="about-card-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="about-card-num">10</div>
+            <div class="about-card-label">Expert Courses</div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon"><i class="fas fa-users"></i></div>
+            <div class="about-card-num">75K+</div>
+            <div class="about-card-label">Students Enrolled</div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon"><i class="fas fa-play-circle"></i></div>
+            <div class="about-card-num">100</div>
+            <div class="about-card-label">Video Lessons</div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon"><i class="fas fa-star"></i></div>
+            <div class="about-card-num">4.8★</div>
+            <div class="about-card-label">Average Rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <img src="images/logo.png" alt="EduTech">
+        <div class="footer-copy">© 2025 EduTech Academy — تعلم اليوم .. لتبني الغد</div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#courses">Courses</a>
+          <a href="profile.html">Profile</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <div class="toast-container"></div>
+  <script src="js/shared.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

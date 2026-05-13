@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduTech — Lesson</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/lesson.css">
+</head>
+<body class="lesson-page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="home.html" class="header-logo">
+      <img src="images/logo.png" alt="EduTech Academy">
+    </a>
+    <div class="header-right">
+      <a href="profile.html" class="avatar-btn" id="userAvatar">A</a>
+    </div>
+  </header>
+
+  <div class="lesson-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="sidebar-course-label">Course Lessons</div>
+        <div class="sidebar-course-title" id="sidebarCourseTitle"></div>
+      </div>
+      <div id="lessonList"></div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="lesson-main">
+
+      <!-- VIDEO -->
+      <div class="video-wrapper">
+        <iframe
+          id="videoFrame"
+          src=""
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- INFO -->
+      <div class="lesson-info-scroll">
+        <div class="breadcrumb">
+          <a href="home.html">Courses</a>
+          <i class="fas fa-chevron-right"></i>
+          <a href="#" id="breadCourse">Course</a>
+          <i class="fas fa-chevron-right"></i>
+          <span id="breadLesson">Lesson</span>
+        </div>
+
+        <h1 class="lesson-title" id="lessonTitle">Loading...</h1>
+
+        <div class="lesson-meta-row">
+          <div class="lesson-meta-item"><i class="fas fa-clock"></i><span id="lessonDur">-</span></div>
+          <div class="lesson-meta-item"><i class="fas fa-user"></i><span id="lessonInstructor">-</span></div>
+          <div class="lesson-done-badge" id="doneBadge">
+            <i class="fas fa-check-circle"></i> Completed
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTION BAR -->
+      <div class="action-bar">
+        <button class="nav-btn prev" id="prevBtn" onclick="goLesson(-1)">
+          <i class="fas fa-arrow-left"></i> Previous
+        </button>
+        <button class="nav-btn mark" id="markBtn" onclick="markDone()">
+          <i class="fas fa-check"></i> Mark Done
+        </button>
+        <span class="lesson-counter" id="lessonCounter"></span>
+        <button class="nav-btn next" id="nextBtn" onclick="goLesson(1)">
+          Next <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+
+    </main>
+  </div>
+
+  <div class="toast-container"></div>
+  <script src="js/shared.js"></script>
+  <script src="js/lesson.js"></script>
+</body>
+</html>
